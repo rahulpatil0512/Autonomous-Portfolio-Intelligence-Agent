@@ -1,20 +1,6 @@
-# 🔐 Secrets
 .env
-
-# 🧠 Python cache
-__pycache__/
-*.pyc
-
-# 📦 Virtual environment
 venv/
 .venv/
-
-# 🗜️ Unnecessary files
+__pycache__/
+*.pyc
 *.zip
-
-# 🖥️ OS files
-.DS_Store
-Thumbs.db
-
-# 🧪 Logs
-*.log
