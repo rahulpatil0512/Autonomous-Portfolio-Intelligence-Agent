@@ -1,0 +1,21 @@
+# ─────────────────────────────────────────────
+# Core
+# ─────────────────────────────────────────────
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+pydantic>=2.0.0
+python-dotenv>=1.0.0
+
+# ─────────────────────────────────────────────
+# Financial Data
+# ─────────────────────────────────────────────
+yfinance>=0.2.40
+pandas>=2.0.0
+requests>=2.31.0
+
+# ─────────────────────────────────────────────
+# LLM Providers (install all, use what you have keys for)
+# ─────────────────────────────────────────────
+anthropic>=0.26.0          # Claude — https://console.anthropic.com
+openai>=1.30.0             # OpenAI — https://platform.openai.com/api-keys
+google-generativeai>=0.7.0 # Gemini — https://aistudio.google.com/app/apikey
